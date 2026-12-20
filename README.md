@@ -5,7 +5,7 @@ Repository ini berisi hasil pengerjaan **Tugas Latihan Mandiri Pertemuan 3 (Navi
 - **Nama**: Em Sandi Satu Wiyanto
 - **NIM**: 3012210013
 - **Email**: em.wiyanto22@student.uisi.ac.id
-- **GitHub**: [@emwiyanto](https://github.com/emwiyanto)
+- **GitHub**: [@emwiyanto3012210013](https://github.com/emwiyanto3012210013)
 
 ## Daftar File
 
