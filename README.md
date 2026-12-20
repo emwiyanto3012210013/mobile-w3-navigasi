@@ -11,10 +11,10 @@ Repository ini berisi hasil pengerjaan **Tugas Latihan Mandiri Pertemuan 3 (Navi
 
 | Bagian | File | Deskripsi |
 | --- | --- | --- |
-| Latihan 1 · push & pop | [`lib/latihan1_push_pop.dart`](./lib/latihan1_push_pop.dart) | Dua halaman (**Beranda** dan **Tentang**) yang saling berpindah menggunakan `Navigator.push` dan `Navigator.pop`. |
-| Latihan 2 · Kirim data | [`lib/latihan2_kirim_data.dart`](./lib/latihan2_kirim_data.dart) | Daftar 3 produk (`Produk`); mengetuk salah satu membuka halaman detail berisi nama dan harga lewat constructor. |
-| Latihan 3 · Named routes | [`lib/latihan3_named_routes.dart`](./lib/latihan3_named_routes.dart) | 3 halaman (`'/'`, `'/detail'`, `'/setelan'`) menggunakan named routes serta mengirim satu argumen lewat `Navigator.pushNamed`. |
-| Bonus · BottomNavigationBar | [`lib/bonus_bottom_nav.dart`](./lib/bonus_bottom_nav.dart) | 3 tab (**Beranda**, **Cari**, **Profil**) menggunakan `BottomNavigationBar` di dalam `StatefulWidget`. |
+| Latihan 1: push & pop | [`lib/latihan1_push_pop.dart`](./lib/latihan1_push_pop.dart) | Dua halaman (**Beranda** dan **Tentang**) yang saling berpindah menggunakan `Navigator.push` dan `Navigator.pop`. |
+| Latihan 2: Kirim data | [`lib/latihan2_kirim_data.dart`](./lib/latihan2_kirim_data.dart) | Daftar 3 produk (`Produk`); mengetuk salah satu membuka halaman detail berisi nama dan harga lewat constructor. |
+| Latihan 3: Named routes | [`lib/latihan3_named_routes.dart`](./lib/latihan3_named_routes.dart) | 3 halaman (`'/'`, `'/detail'`, `'/setelan'`) menggunakan named routes serta mengirim satu argumen lewat `Navigator.pushNamed`. |
+| Tambahan: BottomNavigationBar | [`lib/bonus_bottom_nav.dart`](./lib/bonus_bottom_nav.dart) | 3 tab (**Beranda**, **Cari**, **Profil**) menggunakan `BottomNavigationBar` di dalam `StatefulWidget`. |
 | Menu Gabungan | [`lib/main.dart`](./lib/main.dart) | Menu utama untuk membuka keempat latihan dari satu aplikasi. |
 | Pengujian | [`test/widget_test.dart`](./test/widget_test.dart) | Widget test untuk memverifikasi keempat fitur navigasi. |
 
@@ -41,14 +41,14 @@ flutter test
 
 ## Screenshot Tampilan
 
-### Latihan 1 · push & pop
-![Latihan 1 - push & pop](./screenshots/latihan1_push_pop.png)
+### Latihan 1: push & pop
+![Latihan 1: push & pop](./screenshots/latihan1_push_pop.png)
 
-### Latihan 2 · Kirim data (Daftar 3 Produk)
-![Latihan 2 - Kirim data](./screenshots/latihan2_kirim_data.png)
+### Latihan 2: Kirim data (Daftar 3 Produk)
+![Latihan 2: Kirim data](./screenshots/latihan2_kirim_data.png)
 
-### Latihan 3 · Named routes
-![Latihan 3 - Named routes](./screenshots/latihan3_named_routes.png)
+### Latihan 3: Named routes
+![Latihan 3: Named routes](./screenshots/latihan3_named_routes.png)
 
-### Bonus · BottomNavigationBar (Beranda, Cari, Profil)
-![Bonus - BottomNavigationBar](./screenshots/bonus_bottom_nav.png)
+### Tambahan: BottomNavigationBar (Beranda, Cari, Profil)
+![Bonus: BottomNavigationBar](./screenshots/bonus_bottom_nav.png)
